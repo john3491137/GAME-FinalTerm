@@ -24,7 +24,7 @@
 
 ## 網頁版本
 
-網頁檔案由 **Godot 4.7.2** Web 匯出器產生，使用 WebAssembly、JavaScript 和 PCK 遊戲包。本機 HTTP 資源回應檢查為 200。推送到 `main` 後，`.github/workflows/deploy-pages.yml` 會部署 `docs/`；預期網址為 <https://john3491137.github.io/GAME-FinalTerm/>。首次部署狀態以 GitHub Actions 工作流程結果為準。
+網頁檔案由 **Godot 4.7.2** Web 匯出器產生，使用 WebAssembly、JavaScript 和 PCK 遊戲包。GitHub Actions 部署已成功，公開首頁回應 HTTP 200：<https://john3491137.github.io/GAME-FinalTerm/>。部署執行紀錄：[GitHub Actions](https://github.com/john3491137/GAME-FinalTerm/actions/runs/48063905573)。工作流程檔為 `.github/workflows/deploy-pages.yml`。
 
 ## 技能使用
 

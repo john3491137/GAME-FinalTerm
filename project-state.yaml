@@ -1,0 +1,45 @@
+project_id: force-motion-sokoban
+mode: guided
+current_phase: sdlc-release
+requirements_version: 1.0
+gate_status: implementation-verified
+dt_handoff: approved
+sdlc_release: pending-github-pages
+final_acceptance: pending-online-deployment
+confirmed:
+  - Traditional-Chinese elementary science game for grade five, Unit 4 Force and Motion
+  - Three levels cover force types, force measurement, and applications of force
+  - Each level has one interactive unit with three questions; all three must be solved before its Sokoban level opens
+  - Four-direction grid movement; pushing only, one box at a time; no pulling, wall crossing, or overlapping boxes
+  - A box can be pushed off a goal when the destination is free
+  - Show a score per level and a final progress summary
+  - Main character is a 3D little prince wearing a cape
+  - Gameplay direction E, Three Experiment Cards, selected by user
+  - Visual direction C, Toy Box Diorama, selected by user
+  - Godot project, editable Blender source, and GitHub Pages web delivery requested
+  - Balanced design profile L 0.40, E 0.20, M 0.15, A 0.25; guessing penalty 0.15, overload penalty 0.10
+  - Prototype indicators: answer accuracy, hints/retries, Sokoban moves, recovery after getting stuck
+assumptions:
+  - Scoring is based on correct answers, puzzle completion, and efficient pushes; wrong answers can be retried
+  - Scores and progress remain local to the browser
+  - Stage and question content uses elementary-school language and simplified but accurate physics explanations
+artifacts:
+  brief: project-brief.md
+  decisions: decision-log.md
+  changes: change-log.md
+  traceability: requirements-traceability.md
+  skill_application: SKILLS_USED.md
+  visual_directions: visual-directions/OPTIONS.md
+  godot_project: project.godot
+  blender_scene: assets/blender/force_motion_scene.blend
+  web_export: docs/index.html
+  pages_workflow: .github/workflows/deploy-pages.yml
+passed_tests:
+  - Godot 4.7.2 headless import and script parse
+  - Puzzle push/pull/wall/box overlap/goal behavior checks
+  - Three quiz gates, solvable levels, level scores, and final summary
+  - Web export; index.html, index.js, index.wasm, and index.pck return HTTP 200 locally
+  - Blender 5.3 opens editable scene (119 objects); both named actions present
+known_limitations:
+  - Live GitHub Pages deployment awaits workflow run after publishing
+  - Interactive browser display was not visually checked; local HTTP asset responses and Godot headless game-flow tests passed
